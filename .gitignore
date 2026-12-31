@@ -6,4 +6,3 @@ dist
 apps/api/data/upwork-token.json
 apps/api/data/agent-runs.json
 
-config.bat
